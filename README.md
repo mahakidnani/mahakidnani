@@ -1,4 +1,4 @@
-# 💫 About Me:
+ About Me:
 I am currently working on verdiq - Verdiq simplifies stock analysis by focusing on clarity and decision-making.<br>I am looking to collaborate in projects targeting Junior Project Management and creative design thinker role.<br>I am currently learning about Jira, Notion project management tools.<br>Ask me about business, social, user or any design problem and I promise to structure it with potential solution.<br>Fun Fact about me - Always ready to go watch sunsets no matter how far it is. 
 
 
