@@ -1,4 +1,4 @@
-
+I research companies, find real problems, and build practical solutions. Currently on a 30 days 30 startups challenge.
 
 
  Socials:
